@@ -6,11 +6,6 @@ This application allows users to log in, view timesheets, create/update entries,
 
 ---
 
-# Live Demo
-(Deploy on Vercel and paste link here)
-
----
-
 # Login Credentials (Dummy Auth)
 Email: john@example.com  
 Password: password
@@ -39,6 +34,8 @@ Open:
 http://localhost:3000/login
 ```
 
+---
+
 # Frameworks / Libraries Used
 Technology	Purpose
 Next.js 14 (App Router)	Frontend + API
@@ -49,6 +46,8 @@ React Hook Form	Form handling
 Zod	Form validation
 Axios	API calls
 Jest + Testing Library	Unit testing
+
+---
 
 # Features
 Authentication
@@ -78,10 +77,14 @@ Hours stepper
 Form validation
 Create & Update entry
 
+---
+
 # API Routes
 /api/auth → NextAuth
 /api/timesheets → Dummy timesheet list
 /api/entries → Create / Update / Delete entries
+
+---
 
 # Folder Structure
 app/
@@ -104,6 +107,8 @@ lib/
 types/
   timesheet.ts
   
+---
+
 # Assumptions / Notes
 Authentication is dummy (no real database).
 Timesheet data is mocked.
@@ -121,6 +126,7 @@ Protected routes handled via Next.js proxy.
 State managed via React hooks.
 Clean and readable folder structure.
 
+---
 
 ## Time Spent
 Task	Time
@@ -134,6 +140,8 @@ Testing	0.5 hr
 README + cleanup	0.5 hr
 
 Total: ~10 hours
+
+---
 
 # Future Improvements
 Connect to real database (PostgreSQL / MongoDB)
