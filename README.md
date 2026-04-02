@@ -1,12 +1,8 @@
+README.md
 # Ticktock – Timesheet Management App
 
 A small SaaS-style Timesheet Management application built with Next.js, TypeScript, TailwindCSS, and NextAuth.  
 This application allows users to log in, view timesheets, create/update entries, and manage weekly timesheets.
-
----
-
-# Live Demo
-(Deploy on Vercel and paste link here)
 
 ---
 
@@ -36,7 +32,11 @@ npm run dev
 Open:
 
 http://localhost:3000/login
-Frameworks / Libraries Used
+```
+
+---
+
+# Frameworks / Libraries Used
 Technology	Purpose
 Next.js 14 (App Router)	Frontend + API
 TypeScript	Type safety
@@ -46,7 +46,10 @@ React Hook Form	Form handling
 Zod	Form validation
 Axios	API calls
 Jest + Testing Library	Unit testing
-Features
+
+---
+
+# Features
 Authentication
 Login using NextAuth (Credentials Provider)
 Dummy authentication
@@ -73,13 +76,17 @@ Task description
 Hours stepper
 Form validation
 Create & Update entry
-API Routes
+
+---
+
+# API Routes
 /api/auth → NextAuth
 /api/timesheets → Dummy timesheet list
 /api/entries → Create / Update / Delete entries
-Testing
-Basic unit test included for StatusBadge component
-Folder Structure
+
+---
+
+# Folder Structure
 app/
   api/
     auth/
@@ -99,7 +106,10 @@ lib/
   auth.ts
 types/
   timesheet.ts
-Assumptions / Notes
+  
+---
+
+# Assumptions / Notes
 Authentication is dummy (no real database).
 Timesheet data is mocked.
 Entries are stored in memory (temporary storage).
@@ -115,7 +125,10 @@ Authentication handled via NextAuth.
 Protected routes handled via Next.js proxy.
 State managed via React hooks.
 Clean and readable folder structure.
-Time Spent
+
+---
+
+## Time Spent
 Task	Time
 Project setup	1 hr
 Authentication	1.5 hr
@@ -128,7 +141,9 @@ README + cleanup	0.5 hr
 
 Total: ~10 hours
 
-Future Improvements
+---
+
+# Future Improvements
 Connect to real database (PostgreSQL / MongoDB)
 Implement real date filtering
 Add user roles
@@ -138,8 +153,4 @@ Improve unit test coverage
 Add E2E tests
 Author
 
-Aman Mishra
-
-License
-
-This project is for assessment/demo purposes.
+Made with Love BY Aman-Mishra
